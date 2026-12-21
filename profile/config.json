@@ -1,0 +1,113 @@
+{
+  "username": "HoangHuy206",
+  "shortName": "HOANGHUY",
+  "role": "Full-stack developer building web apps, tools & mobile experiences",
+  "location": "",
+  "avatar": {
+    "path": "profile/avatar.jpg",
+    "mode": "full-grid"
+  },
+  "about": [
+    {
+      "message": "feat(snap): building dynamic QR studio & self-hosted media platform",
+      "date": "today"
+    },
+    {
+      "message": "chore(stack): exploring FastAPI, Capacitor & modern TypeScript tooling",
+      "date": "this week"
+    },
+    {
+      "message": "ship(zonemart): built full-stack storefront & delivery workflows with Vue",
+      "date": "last month"
+    },
+    {
+      "message": "init(github): started shipping open-source web, bot & iOS projects",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "Vue.js", "slug": "vuedotjs" },
+    { "name": "Node.js", "slug": "nodedotjs" },
+    { "name": "HTML", "slug": "html5" },
+    { "name": "CSS", "slug": "css" },
+    { "name": "Docker", "slug": "docker" },
+    { "name": "Git", "slug": "git" },
+    { "name": "GitHub", "slug": "github" },
+    { "name": "Tailwind", "slug": "tailwindcss" }
+  ],
+  "projects": [
+    {
+      "name": "Snap",
+      "url": "https://github.com/HoangHuy206/Snap",
+      "description": "Open-source Dynamic QR Studio & self-hostable media sharing platform.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "FastAPI", "Capacitor"]
+    },
+    {
+      "name": "ZoneMart",
+      "url": "https://github.com/HoangHuy206/ZoneMart",
+      "description": "Modern e-commerce storefront and order management platform.",
+      "language": "Vue",
+      "tags": ["Vue.js", "JavaScript", "Web App"]
+    },
+    {
+      "name": "HH-YouTube",
+      "url": "https://github.com/HoangHuy206/HH-YouTube",
+      "description": "Custom iOS YouTube enhancement and media playback tweak.",
+      "language": "Objective-C++",
+      "tags": ["iOS", "Objective-C++", "Media"]
+    },
+    {
+      "name": "BOTZALO",
+      "url": "https://github.com/HoangHuy206/BOTZALO",
+      "description": "Automated Zalo messaging bot and workflow integration toolkit.",
+      "language": "JavaScript",
+      "tags": ["Node.js", "Bot", "Automation"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@h_wuy206",
+      "url": "https://www.instagram.com/h_wuy206/",
+      "slug": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "HoangHuy206",
+      "url": "https://github.com/HoangHuy206",
+      "slug": "github"
+    },
+    {
+      "label": "Facebook",
+      "handle": "Huy2812206",
+      "url": "https://www.facebook.com/Huy2812206",
+      "slug": "facebook"
+    },
+    {
+      "label": "Email",
+      "handle": "hhuy85895@gmail.com",
+      "url": "mailto:hhuy85895@gmail.com",
+      "slug": "gmail"
+    }
+  ],
+  "theme": {
+    "accent": "cyan",
+    "light": {
+      "card": "#F0FAFB",
+      "border": "#CBE6EA",
+      "text": "#072227",
+      "secondary": "#4B6E75",
+      "squares": ["#E0F2F5", "#A5E8F0", "#45D0E0", "#06B6D4", "#0E7490"]
+    },
+    "dark": {
+      "card": "#081214",
+      "border": "#162C31",
+      "text": "#ECFEFF",
+      "secondary": "#84A8AF",
+      "squares": ["#0F2328", "#124552", "#0E7490", "#06B6D4", "#67E8F9"]
+    }
+  }
+}

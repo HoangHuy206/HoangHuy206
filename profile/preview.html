@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>HoangHuy206 — Profile Cards Preview</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, sans-serif; background: #111827; color: #f3f4f6; }
+    .container { display: grid; grid-template-columns: 1fr; gap: 32px; padding: 28px; max-width: 960px; margin: 0 auto; }
+    .panel { border-radius: 16px; padding: 24px; border: 1px solid #374151; }
+    .panel.dark { background: #0d1117; color: #e6edf3; }
+    .panel.light { background: #ffffff; color: #1f2328; }
+    .mode-label { font-size: 12px; font-weight: 700; letter-spacing: 0.1em; opacity: 0.7; margin-bottom: 16px; }
+    .readme-wrap { width: 100%; max-width: 896px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
+    .full { width: 100%; display: block; }
+    .pair { display: flex; gap: 2%; }
+    .pair > img, .pair > a { width: 49%; display: block; }
+    .pair > a > img { width: 100%; display: block; }
+    .links { display: flex; justify-content: space-between; gap: 2%; }
+    .links > a { width: 23.5%; display: block; }
+    .links > a > img { width: 100%; display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    
+    <section class="panel dark">
+      <div class="mode-label">DARK MODE</div>
+      <div class="readme-wrap">
+        <img src="cards/header-dark.svg" class="full" alt="Header" />
+        <img src="cards/stack-dark.svg" class="full" alt="Stack" />
+        <div class="pair">
+          <img src="cards/stats-dark.svg" alt="Stats" />
+          <img src="cards/languages-dark.svg" alt="Languages" />
+        </div>
+        <img src="cards/streak-dark.svg" class="full" alt="Streak" />
+        <img src="cards/projects-heading-dark.svg" class="full" alt="Projects heading" />
+        <div class="pair">
+          <a href="https://github.com/HoangHuy206/Snap" target="_blank"><img src="cards/project-1-dark.svg" alt="Project 1" /></a>
+          <a href="https://github.com/HoangHuy206/ZoneMart" target="_blank"><img src="cards/project-2-dark.svg" alt="Project 2" /></a>
+        </div>
+        <div class="pair">
+          <a href="https://github.com/HoangHuy206/HH-YouTube" target="_blank"><img src="cards/project-3-dark.svg" alt="Project 3" /></a>
+          <a href="https://github.com/HoangHuy206/BOTZALO" target="_blank"><img src="cards/project-4-dark.svg" alt="Project 4" /></a>
+        </div>
+        <div class="links">
+          <a href="https://www.instagram.com/h_wuy206/" target="_blank"><img src="cards/link-1-dark.svg" alt="Instagram" /></a><a href="https://github.com/HoangHuy206" target="_blank"><img src="cards/link-2-dark.svg" alt="GitHub" /></a><a href="https://www.facebook.com/Huy2812206" target="_blank"><img src="cards/link-3-dark.svg" alt="Facebook" /></a><a href="mailto:hhuy85895@gmail.com" target="_blank"><img src="cards/link-4-dark.svg" alt="Email" /></a>
+        </div>
+        <img src="cards/footer-dark.svg" class="full" alt="Footer" />
+      </div>
+    </section>
+  
+    
+    <section class="panel light">
+      <div class="mode-label">LIGHT MODE</div>
+      <div class="readme-wrap">
+        <img src="cards/header-light.svg" class="full" alt="Header" />
+        <img src="cards/stack-light.svg" class="full" alt="Stack" />
+        <div class="pair">
+          <img src="cards/stats-light.svg" alt="Stats" />
+          <img src="cards/languages-light.svg" alt="Languages" />
+        </div>
+        <img src="cards/streak-light.svg" class="full" alt="Streak" />
+        <img src="cards/projects-heading-light.svg" class="full" alt="Projects heading" />
+        <div class="pair">
+          <a href="https://github.com/HoangHuy206/Snap" target="_blank"><img src="cards/project-1-light.svg" alt="Project 1" /></a>
+          <a href="https://github.com/HoangHuy206/ZoneMart" target="_blank"><img src="cards/project-2-light.svg" alt="Project 2" /></a>
+        </div>
+        <div class="pair">
+          <a href="https://github.com/HoangHuy206/HH-YouTube" target="_blank"><img src="cards/project-3-light.svg" alt="Project 3" /></a>
+          <a href="https://github.com/HoangHuy206/BOTZALO" target="_blank"><img src="cards/project-4-light.svg" alt="Project 4" /></a>
+        </div>
+        <div class="links">
+          <a href="https://www.instagram.com/h_wuy206/" target="_blank"><img src="cards/link-1-light.svg" alt="Instagram" /></a><a href="https://github.com/HoangHuy206" target="_blank"><img src="cards/link-2-light.svg" alt="GitHub" /></a><a href="https://www.facebook.com/Huy2812206" target="_blank"><img src="cards/link-3-light.svg" alt="Facebook" /></a><a href="mailto:hhuy85895@gmail.com" target="_blank"><img src="cards/link-4-light.svg" alt="Email" /></a>
+        </div>
+        <img src="cards/footer-light.svg" class="full" alt="Footer" />
+      </div>
+    </section>
+  
+  </div>
+</body>
+</html>
